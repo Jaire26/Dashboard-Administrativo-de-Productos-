@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopMaster</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Administración ShopMaster</h1>
+
+            <div class="barraherramientas">
+                <input type="text" id="buscar" placeholder="Buscar por nombre (Enter)...">
+
+                <select id="seleccionarCategoria">
+                    <option value="">Todas las categorías</option>
+                </select>
+
+                <select id="seleccionarOrden">
+                    <option value="title-asc">Título (A-Z)</option>
+                    <option value="title-desc">Título (Z-A)</option>
+                    <option value="price-asc">Precio (Menor a Mayor)</option>
+                    <option value="price-desc">Precio (Mayor a Menor)</option>
+                </select>
+
+                <button class="btn-agregar" id="btnNuevoProducto">+ Nuevo Producto</button>
+            </div>
+        </header>
+
+        <main>
+            <table id="TablaProductos">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Foto</th>
+                        <th>Título</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="cuerpoTabla">
+                </tbody>
+            </table>
+        </main>
+
+        <footer>
+            <div class="paginacion">
+                <button id="btnAnterior" disabled>Anterior</button>
+                <span id="indicadorPagina">Página 1</span>
+                <button id="btnSiguiente">Siguiente</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="productos.js"></script>
+</body>
+</html>
